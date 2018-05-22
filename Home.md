@@ -5,9 +5,15 @@ The air vehicle is built off of the Parrot AR Drone 2.0. Collision detection is 
 Meet our team:
 
 Crista Mondragon - Team captain that oversees the overall build of the drones, also, works on collision detection
+
 Mohammad Mohammad - Oversees autonomous flying aspects of the drone, as well as, works on the monitoring and networking of the drones
+
 Keefe Li - Works on mechanical aspects of quadcopters including designing CAD files for casings and building upon the drone
+
 Jesus Resendiz - Works on mechanical aspects of quadcopters including designing CAD files for casings and building upon the drone
+
 Tyler Robinson - Works on voice control software for autonomous flying
-Hasan Sehwail - Works on voice control along with creating the Unity simulation for algorithm testing 
+
+Hasan Sehwail - Works on voice control along with creating the Unity simulation for algorithm testing
+ 
 Luqmaan Baiyat - Works on collisions detection software and electrical components of the drones
